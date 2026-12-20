@@ -81,6 +81,26 @@ The chatbot generally:
 
 All 15 responses were considered acceptable in the qualitative review.
 
+### 3.6 Manual Evaluation of Concept Answers and Source Coverage
+
+The 20 concept questions were manually evaluated against their expected answers using a three-level rubric:
+
+1.0: Correct and sufficiently complete answer.
+0.5: Partially correct answer with an important omission.
+0.0: Incorrect, unanswered or unsupported answer.
+
+The chatbot achieved 14.5 out of 20 marks, resulting in a concept answer accuracy of 72.5%.
+
+Citation coverage was separately assessed by checking whether the expected source URL for each concept question appeared in the chatbot response's source list. The expected URL was present for 17 of the 20 questions, resulting in 85% expected-source URL coverage.
+
+This URL coverage measure does not establish that every factual claim is supported by its cited page. Full claim-level citation accuracy has not yet been independently verified.
+
+The main concept-answer issues identified were incomplete explanations, incorrect base terminology, failure to derive the number of Gole symbols for a six-digit number, and unnecessary refusal when relevant information was available.
+
+The 15 valid conversion questions achieved 15/15 correct results (100%). Two invalid numeric inputs were correctly rejected. All 50 evaluation questions executed without runtime errors.
+
+A quantitative baseline was not recorded before the changes. Therefore, a numerical before-and-after comparison cannot be established.
+
 ## 4. Observed Limitations
 
 1. Retrieval does not always return the most relevant information.
