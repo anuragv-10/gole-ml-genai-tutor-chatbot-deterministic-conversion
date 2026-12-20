@@ -1,0 +1,17 @@
+{
+  "name": "gole-ml-genai-tutor-chatbot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+    
+  },
+  "keywords": [],
+  "author": "Vetsa Anuraga Chandan",
+  "license": "MIT",
+  "description": "Gole Number System educational tutor chatbot using RAG and deterministic conversion.",
+  "dependencies": {
+    "@gole-number-system/gole-core": "^1.0.0"
+  }
+}
